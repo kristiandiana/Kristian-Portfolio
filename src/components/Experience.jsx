@@ -29,6 +29,15 @@ const Experience = ({ currentSection, setCurrentSection }) => {
 
   const workExperience = [
     {
+      title: "Incoming Software Engineer Intern",
+      company: "Royal Bank of Canada (RBC Amplify Developer)",
+      location: "Toronto",
+      duration: "May 2026 – Aug. 2026",
+      achievements: [],
+      technologies: [],
+      color: "#667eea",
+    },
+    {
       title: "Software Engineer Intern",
       company: "GCT Maintenance Solutions Inc.",
       location: "Canada (Remote)",
@@ -213,39 +222,6 @@ const Experience = ({ currentSection, setCurrentSection }) => {
                     {job.location} • {job.duration}
                   </p>
                 </div>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.4 + index * 0.1 }}
-                style={{ marginBottom: "20px" }}
-              >
-                <h4
-                  style={{
-                    fontSize: "1rem",
-                    fontWeight: "600",
-                    color: "#333",
-                    marginBottom: "10px",
-                  }}
-                >
-                  Key Achievements:
-                </h4>
-                <ul
-                  style={{
-                    fontSize: "0.9rem",
-                    color: "#666",
-                    paddingLeft: "20px",
-                    margin: 0,
-                    lineHeight: "1.5",
-                  }}
-                >
-                  {job.achievements.map((achievement, idx) => (
-                    <li key={idx} style={{ marginBottom: "5px" }}>
-                      {achievement}
-                    </li>
-                  ))}
-                </ul>
               </motion.div>
 
               <motion.div

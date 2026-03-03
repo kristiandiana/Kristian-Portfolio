@@ -4,6 +4,7 @@ import Footer from "./Footer.jsx";
 import trafficLightGif from "../assets/trafficlightrl.gif";
 import justTheInstructionsImg from "../assets/justtheinstructions.jpg";
 import ocularGif from "../assets/ocular.gif";
+import clearCodeImg from "../assets/clearcode.jpg";
 
 const Projects = ({ currentSection, setCurrentSection }) => {
   const [isMobile, setIsMobile] = React.useState(window.innerWidth <= 768);
@@ -114,6 +115,22 @@ const Projects = ({ currentSection, setCurrentSection }) => {
       order: 3,
     },
     {
+      title: "Clear Code",
+      devpost: "https://devpost.com/software/clear-code",
+      image: clearCodeImg,
+      description:
+        "Awarded “Best Quality Education Hack” in McMaster’s GDG Hackathon 2026 (top 10% of 60+ projects). Built a VS Code extension to capture real-time editor events, streaming timestamped code change deltas and AI citation events to a Firestore-backed data pipeline for timeline-based contribution tracking.",
+      highlights: [],
+      technologies: [
+        "VS Code Extension API",
+        "TypeScript",
+        "Firebase",
+        "Firestore",
+      ],
+      color: "#667eea",
+      order: 4,
+    },
+    {
       title: "SparkSlides",
       github: "https://github.com/IainMac32/GDSChackathon",
       devpost: "https://devpost.com/software/sparkslides",
@@ -134,7 +151,7 @@ const Projects = ({ currentSection, setCurrentSection }) => {
         "Google Image Search API",
       ],
       color: "#667eea",
-      order: 4,
+      order: 5,
     },
     {
       title: "Second Brain for Students",
@@ -157,7 +174,7 @@ const Projects = ({ currentSection, setCurrentSection }) => {
         "RAG",
       ],
       color: "#667eea",
-      order: 5,
+      order: 6,
     },
   ];
 

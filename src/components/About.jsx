@@ -295,7 +295,7 @@ const About = ({ currentSection, setCurrentSection }) => {
               {[
                 { icon: "🎯", text: "3x3 Rubik's Cube Sub-20s" },
                 { icon: "🎣", text: "PB Pike 30+ inches" },
-                { icon: "🏋️", text: "Weightlifting (215lbs Bench PR)" },
+                { icon: "🏋️", text: "Weightlifting (225lbs Bench PR)" },
                 { icon: "🎵", text: "Concert Goer (25+ shows)" },
                 { icon: "🌍", text: "4 Continents Travelled" },
               ].map((interest, idx) => (
