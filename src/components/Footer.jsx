@@ -1,5 +1,5 @@
 import React from "react";
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 import { FileEarmarkText, Download } from "react-bootstrap-icons";
 
 const Footer = ({ currentSection, setCurrentSection }) => {
@@ -11,7 +11,7 @@ const Footer = ({ currentSection, setCurrentSection }) => {
   ];
 
   return (
-    <motion.footer
+    <Motion.footer
       initial={{ opacity: 0, y: 50 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, delay: 0.5 }}
@@ -25,7 +25,7 @@ const Footer = ({ currentSection, setCurrentSection }) => {
       }}
     >
       {/* Decorative Line */}
-      <motion.div
+      <Motion.div
         initial={{ scaleX: 0 }}
         animate={{ scaleX: 1 }}
         transition={{ duration: 1, delay: 0.7 }}
@@ -47,7 +47,7 @@ const Footer = ({ currentSection, setCurrentSection }) => {
         }}
       >
         {/* Navigation Links */}
-        <motion.div
+        <Motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.8 }}
@@ -62,7 +62,7 @@ const Footer = ({ currentSection, setCurrentSection }) => {
           {links.map((link) => {
             const isActive = currentSection === link.path;
             return (
-              <motion.button
+              <Motion.button
                 key={link.path}
                 onClick={() => setCurrentSection(link.path)}
                 whileHover={{
@@ -78,7 +78,6 @@ const Footer = ({ currentSection, setCurrentSection }) => {
                   borderRadius: "25px",
                   padding: "12px 24px",
                   color: isActive ? "white" : "rgba(255, 255, 255, 0.8)",
-                  border: "none",
                   cursor: "pointer",
                   fontSize: "1rem",
                   fontWeight: "500",
@@ -88,13 +87,13 @@ const Footer = ({ currentSection, setCurrentSection }) => {
                 }}
               >
                 {link.label}
-              </motion.button>
+              </Motion.button>
             );
           })}
-        </motion.div>
+        </Motion.div>
 
         {/* Resume Button */}
-        <motion.div
+        <Motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.9 }}
@@ -104,7 +103,7 @@ const Footer = ({ currentSection, setCurrentSection }) => {
             marginBottom: "30px",
           }}
         >
-          <motion.a
+          <Motion.a
             href="https://drive.google.com/file/d/1xfxc0VfBNtWeDMIN4HkHA6KJvUiQM4kN/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
@@ -133,11 +132,11 @@ const Footer = ({ currentSection, setCurrentSection }) => {
             <FileEarmarkText style={{ fontSize: "1.3rem" }} />
             <span>View Resume</span>
             <Download style={{ fontSize: "1rem", opacity: 0.8 }} />
-          </motion.a>
-        </motion.div>
+          </Motion.a>
+        </Motion.div>
 
         {/* Copyright */}
-        <motion.div
+        <Motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 1 }}
@@ -161,7 +160,7 @@ const Footer = ({ currentSection, setCurrentSection }) => {
             reserved.
           </p>
 
-          <motion.p
+          <Motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 1.2 }}
@@ -173,12 +172,12 @@ const Footer = ({ currentSection, setCurrentSection }) => {
             }}
           >
             Built with React, Framer Motion, and lots of espresso
-          </motion.p>
-        </motion.div>
+          </Motion.p>
+        </Motion.div>
       </div>
 
       {/* Floating Elements */}
-      <motion.div
+      <Motion.div
         initial={{ opacity: 0, scale: 0 }}
         animate={{ opacity: 0.1, scale: 1 }}
         transition={{ duration: 2, delay: 1.5 }}
@@ -194,7 +193,7 @@ const Footer = ({ currentSection, setCurrentSection }) => {
         }}
       />
 
-      <motion.div
+      <Motion.div
         initial={{ opacity: 0, scale: 0 }}
         animate={{ opacity: 0.1, scale: 1 }}
         transition={{ duration: 2, delay: 1.7 }}
@@ -209,7 +208,7 @@ const Footer = ({ currentSection, setCurrentSection }) => {
           zIndex: -1,
         }}
       />
-    </motion.footer>
+    </Motion.footer>
   );
 };
 

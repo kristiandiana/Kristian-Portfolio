@@ -1,5 +1,5 @@
 import React from "react";
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 import Footer from "./Footer.jsx";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
@@ -82,7 +82,7 @@ const Contact = ({ currentSection, setCurrentSection }) => {
         background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
       }}
     >
-      <motion.div
+      <Motion.div
         variants={containerVariants}
           initial="hidden"
           animate="visible"
@@ -93,14 +93,14 @@ const Contact = ({ currentSection, setCurrentSection }) => {
         }}
       >
         {/* Header */}
-        <motion.div
+        <Motion.div
           variants={itemVariants}
           style={{
             textAlign: "center",
             marginBottom: "80px",
           }}
         >
-          <motion.h1
+          <Motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
@@ -113,9 +113,9 @@ const Contact = ({ currentSection, setCurrentSection }) => {
             }}
           >
             Let's Connect
-          </motion.h1>
+          </Motion.h1>
 
-          <motion.p
+          <Motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.5 }}
@@ -128,11 +128,11 @@ const Contact = ({ currentSection, setCurrentSection }) => {
           >
             I'm always open to discussing new opportunities, collaborations, or
             just having a chat about technology!
-          </motion.p>
-        </motion.div>
+          </Motion.p>
+        </Motion.div>
 
         {/* Social Links - 2x2 Grid */}
-        <motion.div
+        <Motion.div
           variants={containerVariants}
           style={{
             display: "grid",
@@ -145,7 +145,7 @@ const Contact = ({ currentSection, setCurrentSection }) => {
           {socialLinks.map((social, index) => {
             const IconComponent = social.icon;
             return (
-              <motion.a
+              <Motion.a
                 key={social.name}
                 href={social.url}
                 target={social.name === "Email" ? "_self" : "_blank"}
@@ -177,7 +177,7 @@ const Contact = ({ currentSection, setCurrentSection }) => {
                 }}
               >
                 {/* Hover Effect Background */}
-                <motion.div
+                <Motion.div
                   whileHover={{ opacity: 1 }}
                   style={{
                     position: "absolute",
@@ -191,7 +191,7 @@ const Contact = ({ currentSection, setCurrentSection }) => {
                   }}
                 />
 
-                <motion.div
+                <Motion.div
                   initial={{ scale: 0, rotate: -180 }}
                   animate={{ scale: 1, rotate: 0 }}
                   transition={{ duration: 0.6, delay: 0.3 + index * 0.1 }}
@@ -204,9 +204,9 @@ const Contact = ({ currentSection, setCurrentSection }) => {
                   }}
                 >
                   <IconComponent />
-                </motion.div>
+                </Motion.div>
 
-                <motion.h3
+                <Motion.h3
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.5 + index * 0.1 }}
@@ -219,9 +219,9 @@ const Contact = ({ currentSection, setCurrentSection }) => {
                   }}
                 >
                   {social.name}
-                </motion.h3>
+                </Motion.h3>
 
-                <motion.p
+                <Motion.p
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.6 + index * 0.1 }}
@@ -235,9 +235,9 @@ const Contact = ({ currentSection, setCurrentSection }) => {
                   }}
                 >
                   {social.description}
-                </motion.p>
+                </Motion.p>
 
-                <motion.div
+                <Motion.div
                   initial={{ width: 0 }}
                   animate={{ width: "40px" }}
                   transition={{ duration: 0.5, delay: 0.7 + index * 0.1 }}
@@ -249,13 +249,13 @@ const Contact = ({ currentSection, setCurrentSection }) => {
                     zIndex: 1,
                   }}
                 />
-              </motion.a>
+              </Motion.a>
             );
           })}
-        </motion.div>
+        </Motion.div>
 
         {/* Call to Action */}
-        <motion.div
+        <Motion.div
           variants={itemVariants}
           style={{
             textAlign: "center",
@@ -268,7 +268,7 @@ const Contact = ({ currentSection, setCurrentSection }) => {
             margin: "0 auto",
           }}
         >
-          <motion.h2
+          <Motion.h2
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.8 }}
@@ -280,9 +280,9 @@ const Contact = ({ currentSection, setCurrentSection }) => {
             }}
           >
             Ready to Collaborate?
-          </motion.h2>
+          </Motion.h2>
 
-          <motion.p
+          <Motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.9 }}
@@ -296,9 +296,9 @@ const Contact = ({ currentSection, setCurrentSection }) => {
             Whether you're looking for a software engineer, want to discuss a
             project, or just want to chat about tech - I'd love to hear from
             you! I typically respond within 24 hours.
-          </motion.p>
-        </motion.div>
-      </motion.div>
+          </Motion.p>
+        </Motion.div>
+      </Motion.div>
 
       <Footer
         currentSection={currentSection}

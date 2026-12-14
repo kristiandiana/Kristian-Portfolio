@@ -1,5 +1,5 @@
 import React from "react";
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 import Footer from "./Footer.jsx";
 
 const Experience = ({ currentSection, setCurrentSection }) => {
@@ -104,7 +104,7 @@ const Experience = ({ currentSection, setCurrentSection }) => {
         background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
       }}
     >
-      <motion.div
+      <Motion.div
         variants={containerVariants}
         initial="hidden"
         animate="visible"
@@ -115,14 +115,14 @@ const Experience = ({ currentSection, setCurrentSection }) => {
         }}
       >
         {/* Header */}
-        <motion.div
+        <Motion.div
           variants={itemVariants}
           style={{
             textAlign: "center",
             marginBottom: "60px",
           }}
         >
-          <motion.h1
+          <Motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
@@ -135,8 +135,8 @@ const Experience = ({ currentSection, setCurrentSection }) => {
             }}
           >
             Experience
-          </motion.h1>
-          <motion.p
+          </Motion.h1>
+          <Motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
@@ -148,11 +148,11 @@ const Experience = ({ currentSection, setCurrentSection }) => {
             }}
           >
             Professional experience and technical expertise
-          </motion.p>
-        </motion.div>
+          </Motion.p>
+        </Motion.div>
 
         {/* Work Experience */}
-        <motion.div
+        <Motion.div
           variants={containerVariants}
           style={{
             display: "flex",
@@ -162,7 +162,7 @@ const Experience = ({ currentSection, setCurrentSection }) => {
           }}
         >
           {workExperience.map((job, index) => (
-            <motion.div
+            <Motion.div
               key={job.title}
               variants={itemVariants}
               whileHover={{
@@ -178,7 +178,7 @@ const Experience = ({ currentSection, setCurrentSection }) => {
                 border: "1px solid rgba(255, 255, 255, 0.2)",
               }}
             >
-              <motion.div
+              <Motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.3 + index * 0.1 }}
@@ -222,9 +222,9 @@ const Experience = ({ currentSection, setCurrentSection }) => {
                     {job.location} • {job.duration}
                   </p>
                 </div>
-              </motion.div>
+              </Motion.div>
 
-              <motion.div
+              <Motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.5 + index * 0.1 }}
@@ -253,13 +253,13 @@ const Experience = ({ currentSection, setCurrentSection }) => {
                     </span>
                   ))}
                 </div>
-              </motion.div>
-            </motion.div>
+              </Motion.div>
+            </Motion.div>
           ))}
-        </motion.div>
+        </Motion.div>
 
         {/* Education */}
-        <motion.div
+        <Motion.div
           variants={containerVariants}
           style={{
             display: "flex",
@@ -269,7 +269,7 @@ const Experience = ({ currentSection, setCurrentSection }) => {
           }}
         >
           {education.map((edu, index) => (
-            <motion.div
+            <Motion.div
               key={edu.institution}
               variants={itemVariants}
               whileHover={{
@@ -285,7 +285,7 @@ const Experience = ({ currentSection, setCurrentSection }) => {
                 border: "1px solid rgba(255, 255, 255, 0.2)",
               }}
             >
-              <motion.div
+              <Motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.3 + index * 0.1 }}
@@ -329,9 +329,9 @@ const Experience = ({ currentSection, setCurrentSection }) => {
                     {edu.status} • {edu.location} • Graduating {edu.graduation}
                   </p>
                 </div>
-              </motion.div>
+              </Motion.div>
 
-              <motion.div
+              <Motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.4 + index * 0.1 }}
@@ -351,13 +351,13 @@ const Experience = ({ currentSection, setCurrentSection }) => {
                     </li>
                   ))}
                 </ul>
-              </motion.div>
-            </motion.div>
+              </Motion.div>
+            </Motion.div>
           ))}
-        </motion.div>
+        </Motion.div>
 
         {/* Technical Skills */}
-        <motion.div
+        <Motion.div
           variants={itemVariants}
           style={{
             background: "rgba(255, 255, 255, 0.95)",
@@ -368,7 +368,7 @@ const Experience = ({ currentSection, setCurrentSection }) => {
             border: "1px solid rgba(255, 255, 255, 0.2)",
           }}
         >
-          <motion.h2
+          <Motion.h2
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
@@ -381,7 +381,7 @@ const Experience = ({ currentSection, setCurrentSection }) => {
             }}
           >
             Technical Skills
-          </motion.h2>
+          </Motion.h2>
 
           <div
             style={{
@@ -392,7 +392,7 @@ const Experience = ({ currentSection, setCurrentSection }) => {
           >
             {Object.entries(techSkills).map(
               ([category, skills], categoryIndex) => (
-                <motion.div
+                <Motion.div
                   key={category}
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -420,7 +420,7 @@ const Experience = ({ currentSection, setCurrentSection }) => {
                     }}
                   >
                     {skills.map((skill, skillIndex) => (
-                      <motion.div
+                      <Motion.div
                         key={skill.name}
                         initial={{ opacity: 0, scale: 0.8 }}
                         animate={{ opacity: 1, scale: 1 }}
@@ -449,15 +449,15 @@ const Experience = ({ currentSection, setCurrentSection }) => {
                         >
                           {skill.name}
                         </span>
-                      </motion.div>
+                      </Motion.div>
                     ))}
                   </div>
-                </motion.div>
+                </Motion.div>
               )
             )}
           </div>
-        </motion.div>
-      </motion.div>
+        </Motion.div>
+      </Motion.div>
 
       <Footer
         currentSection={currentSection}

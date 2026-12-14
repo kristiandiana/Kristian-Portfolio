@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 import {
   Grid,
   Person,
@@ -31,7 +31,7 @@ const Navbar = ({ currentSection, setCurrentSection }) => {
   };
 
   return (
-    <motion.nav
+    <Motion.nav
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{
@@ -60,7 +60,7 @@ const Navbar = ({ currentSection, setCurrentSection }) => {
       }}
     >
       {/* Logo */}
-      <motion.div
+      <Motion.div
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
         style={{
@@ -75,10 +75,10 @@ const Navbar = ({ currentSection, setCurrentSection }) => {
         onClick={() => setCurrentSection("home")}
       >
         {isMobile ? "KD" : "Kristian Diana"}
-      </motion.div>
+      </Motion.div>
 
       {/* Current Section Display - Centered */}
-      <motion.div
+      <Motion.div
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 1.8, duration: 0.5 }} // Delay after navbar appears
@@ -94,10 +94,10 @@ const Navbar = ({ currentSection, setCurrentSection }) => {
       >
         {renderIcon()}
         <span>{capitalizeFirstLetter(currentSection)}</span>
-      </motion.div>
+      </Motion.div>
 
       {/* Home Button */}
-      <motion.button
+      <Motion.button
         onClick={() => setCurrentSection("home")}
         whileHover={{ scale: 1.05, y: -2 }}
         whileTap={{ scale: 0.95 }}
@@ -119,8 +119,8 @@ const Navbar = ({ currentSection, setCurrentSection }) => {
       >
         <Grid style={{ marginRight: "6px", fontSize: "16px" }} />
         {!isMobile && <span>Home</span>}
-      </motion.button>
-    </motion.nav>
+      </Motion.button>
+    </Motion.nav>
   );
 };
 

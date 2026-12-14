@@ -1,10 +1,10 @@
 import React from "react";
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 import { Typewriter } from "react-simple-typewriter";
 import { Person, CodeSlash, Link45deg, Briefcase } from "react-bootstrap-icons";
 import ParticlesComponent from "./ParticlesComponent";
 
-const Home = ({ currentSection, setCurrentSection }) => {
+const Home = ({ setCurrentSection }) => {
   const [isMobile, setIsMobile] = React.useState(window.innerWidth <= 768);
   const [viewportHeight, setViewportHeight] = React.useState(
     window.innerHeight
@@ -125,7 +125,7 @@ const Home = ({ currentSection, setCurrentSection }) => {
       >
         <ParticlesComponent id="tsparticles" />
       </div>
-      <motion.div
+      <Motion.div
         variants={containerVariants}
         initial="hidden"
         animate="visible"
@@ -146,7 +146,7 @@ const Home = ({ currentSection, setCurrentSection }) => {
         {cornerButtons.map((corner, index) => {
           const IconComponent = corner.icon;
           return (
-            <motion.button
+            <Motion.button
               key={corner.id}
               variants={itemVariants}
               whileHover={{
@@ -161,7 +161,6 @@ const Home = ({ currentSection, setCurrentSection }) => {
                 gridArea: corner.gridArea,
                 background: "rgba(255, 255, 255, 0.9)",
                 borderRadius: "20px",
-                border: "none",
                 cursor: "pointer",
                 display: "flex",
                 flexDirection: "column",
@@ -174,7 +173,7 @@ const Home = ({ currentSection, setCurrentSection }) => {
                 padding: isMobile ? "8px" : "20px", // Even less padding on mobile
               }}
             >
-              <motion.div
+              <Motion.div
                 initial={{ scale: 0, rotate: -180 }}
                 animate={{ scale: 1, rotate: 0 }}
                 transition={{ delay: 0.5 + index * 0.1, duration: 1.0 }} // Slower icon animation
@@ -186,9 +185,9 @@ const Home = ({ currentSection, setCurrentSection }) => {
                 }}
               >
                 <IconComponent />
-              </motion.div>
+              </Motion.div>
 
-              <motion.h2
+              <Motion.h2
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.7 + index * 0.1, duration: 0.8 }} // Slower text animation
@@ -201,9 +200,9 @@ const Home = ({ currentSection, setCurrentSection }) => {
                 }}
               >
                 {corner.label}
-              </motion.h2>
+              </Motion.h2>
 
-              <motion.div
+              <Motion.div
                 initial={{ width: 0 }}
                 animate={{ width: "60px" }}
                 transition={{ delay: 0.9 + index * 0.1, duration: 1.0 }} // Slower underline animation
@@ -214,12 +213,12 @@ const Home = ({ currentSection, setCurrentSection }) => {
                   marginTop: "10px",
                 }}
               />
-            </motion.button>
+            </Motion.button>
           );
         })}
 
         {/* Central Hero Section - Back to full height but more compact */}
-        <motion.div
+        <Motion.div
           variants={heroVariants}
           style={{
             gridArea: "2 / 1 / 4 / 5", // Back to spanning 2 rows (top to bottom buttons)
@@ -236,7 +235,7 @@ const Home = ({ currentSection, setCurrentSection }) => {
             textAlign: "center",
           }}
         >
-          <motion.h1
+          <Motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2, delay: 0.8 }} // Slower title animation
@@ -249,9 +248,9 @@ const Home = ({ currentSection, setCurrentSection }) => {
             }}
           >
             Hey, it's Kristian!
-          </motion.h1>
+          </Motion.h1>
 
-          <motion.div
+          <Motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1.2, delay: 1.2 }} // Slower typewriter animation
@@ -277,9 +276,9 @@ const Home = ({ currentSection, setCurrentSection }) => {
               delaySpeed={2000}
               style={{ color: "#6366F1", fontWeight: "700" }} // Indigo accent
             />
-          </motion.div>
+          </Motion.div>
 
-          <motion.p
+          <Motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2, delay: 1.5 }} // Slower description animation
@@ -293,9 +292,9 @@ const Home = ({ currentSection, setCurrentSection }) => {
           >
             Explore my projects, experience, and skills through the interactive
             corners of this portfolio.
-          </motion.p>
-        </motion.div>
-      </motion.div>
+          </Motion.p>
+        </Motion.div>
+      </Motion.div>
     </div>
   );
 };

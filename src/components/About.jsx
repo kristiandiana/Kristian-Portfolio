@@ -1,5 +1,5 @@
 import React from "react";
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 import Footer from "./Footer.jsx";
 import cucaiPhoto from "../assets/cucai.jpg";
 import hikingPhoto from "../assets/hiking.JPEG";
@@ -61,7 +61,7 @@ const About = ({ currentSection, setCurrentSection }) => {
         background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
       }}
     >
-      <motion.div
+      <Motion.div
         variants={containerVariants}
         initial="hidden"
         animate="visible"
@@ -72,14 +72,14 @@ const About = ({ currentSection, setCurrentSection }) => {
         }}
       >
         {/* Header Section */}
-        <motion.div
+        <Motion.div
           variants={sectionVariants}
           style={{
             textAlign: "center",
             marginBottom: "60px",
           }}
         >
-          <motion.h1
+          <Motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
@@ -92,8 +92,8 @@ const About = ({ currentSection, setCurrentSection }) => {
             }}
           >
             About Me
-          </motion.h1>
-          <motion.p
+          </Motion.h1>
+          <Motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
@@ -106,11 +106,11 @@ const About = ({ currentSection, setCurrentSection }) => {
           >
             Passionate about software engineering, AI applications, and building
             user-facing features
-          </motion.p>
-        </motion.div>
+          </Motion.p>
+        </Motion.div>
 
         {/* CUCAI Keynote Section */}
-        <motion.div
+        <Motion.div
           variants={sectionVariants}
           style={{
             background: "rgba(255, 255, 255, 0.95)",
@@ -126,7 +126,7 @@ const About = ({ currentSection, setCurrentSection }) => {
             alignItems: "center",
           }}
         >
-          <motion.div
+          <Motion.div
             variants={imageVariants}
             style={{
               borderRadius: "20px",
@@ -143,14 +143,14 @@ const About = ({ currentSection, setCurrentSection }) => {
                 objectFit: "cover",
               }}
             />
-          </motion.div>
+          </Motion.div>
 
-          <motion.div
+          <Motion.div
             initial={{ opacity: 0, x: 30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.5 }}
           >
-            <motion.h2
+            <Motion.h2
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.7 }}
@@ -165,9 +165,9 @@ const About = ({ currentSection, setCurrentSection }) => {
               }}
             >
               Building Products That Matter
-            </motion.h2>
+            </Motion.h2>
 
-            <motion.p
+            <Motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.9 }}
@@ -185,9 +185,9 @@ const About = ({ currentSection, setCurrentSection }) => {
               products people actually use. Leading technical teams has taught
               me that the best innovations happen when you focus on solving real
               problems, not just showing off technical skills.
-            </motion.p>
+            </Motion.p>
 
-            <motion.div
+            <Motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 1.1 }}
@@ -218,12 +218,12 @@ const About = ({ currentSection, setCurrentSection }) => {
                   {skill}
                 </span>
               ))}
-            </motion.div>
-          </motion.div>
-        </motion.div>
+            </Motion.div>
+          </Motion.div>
+        </Motion.div>
 
         {/* Hiking & Personal Interests Section */}
-        <motion.div
+        <Motion.div
           variants={sectionVariants}
           style={{
             background: "rgba(255, 255, 255, 0.95)",
@@ -239,12 +239,12 @@ const About = ({ currentSection, setCurrentSection }) => {
             alignItems: "center",
           }}
         >
-          <motion.div
+          <Motion.div
             initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.5 }}
           >
-            <motion.h2
+            <Motion.h2
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.7 }}
@@ -259,9 +259,9 @@ const About = ({ currentSection, setCurrentSection }) => {
               }}
             >
               Beyond the Code
-            </motion.h2>
+            </Motion.h2>
 
-            <motion.p
+            <Motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.9 }}
@@ -280,9 +280,9 @@ const About = ({ currentSection, setCurrentSection }) => {
               I bring to every technical challenge. This has also made me
               competitive in most areas of life... lmk if you can beat some of
               my stats below!
-            </motion.p>
+            </Motion.p>
 
-            <motion.div
+            <Motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 1.1 }}
@@ -299,7 +299,7 @@ const About = ({ currentSection, setCurrentSection }) => {
                 { icon: "🎵", text: "Concert Goer (25+ shows)" },
                 { icon: "🌍", text: "4 Continents Travelled" },
               ].map((interest, idx) => (
-                <motion.div
+                <Motion.div
                   key={idx}
                   initial={{ opacity: 0, scale: 0.8 }}
                   animate={{ opacity: 1, scale: 1 }}
@@ -324,12 +324,12 @@ const About = ({ currentSection, setCurrentSection }) => {
                   >
                     {interest.text}
                   </span>
-                </motion.div>
+                </Motion.div>
               ))}
-            </motion.div>
-          </motion.div>
+            </Motion.div>
+          </Motion.div>
 
-          <motion.div
+          <Motion.div
             variants={imageVariants}
             style={{
               borderRadius: "20px",
@@ -346,9 +346,9 @@ const About = ({ currentSection, setCurrentSection }) => {
                 objectFit: "cover",
               }}
             />
-          </motion.div>
-        </motion.div>
-      </motion.div>
+          </Motion.div>
+        </Motion.div>
+      </Motion.div>
 
       <Footer
         currentSection={currentSection}

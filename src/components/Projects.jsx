@@ -1,5 +1,5 @@
 import React from "react";
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 import Footer from "./Footer.jsx";
 import trafficLightGif from "../assets/trafficlightrl.gif";
 import justTheInstructionsImg from "../assets/justtheinstructions.jpg";
@@ -187,7 +187,7 @@ const Projects = ({ currentSection, setCurrentSection }) => {
         background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
       }}
     >
-      <motion.div
+      <Motion.div
         variants={containerVariants}
         initial="hidden"
         animate="visible"
@@ -198,14 +198,14 @@ const Projects = ({ currentSection, setCurrentSection }) => {
         }}
       >
         {/* Personal Projects Section */}
-        <motion.div
+        <Motion.div
           variants={projectVariants}
           style={{
             textAlign: "center",
             marginBottom: "60px",
           }}
         >
-          <motion.h1
+          <Motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
@@ -218,8 +218,8 @@ const Projects = ({ currentSection, setCurrentSection }) => {
             }}
           >
             Personal Projects
-          </motion.h1>
-          <motion.p
+          </Motion.h1>
+          <Motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
@@ -232,10 +232,10 @@ const Projects = ({ currentSection, setCurrentSection }) => {
           >
             Demonstrating skills gained through independent research and
             projects.
-          </motion.p>
-        </motion.div>
+          </Motion.p>
+        </Motion.div>
 
-        <motion.div
+        <Motion.div
           variants={containerVariants}
           style={{
             display: "flex",
@@ -245,7 +245,7 @@ const Projects = ({ currentSection, setCurrentSection }) => {
           }}
         >
           {projects.map((project, index) => (
-            <motion.div
+            <Motion.div
               key={project.title}
               variants={projectVariants}
               style={{
@@ -264,7 +264,7 @@ const Projects = ({ currentSection, setCurrentSection }) => {
             >
               {/* Project Image - Only show if image exists */}
               {project.image && (
-                <motion.div
+                <Motion.div
                   initial={{ opacity: 0, x: -30 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.6, delay: 0.3 + index * 0.1 }}
@@ -289,11 +289,11 @@ const Projects = ({ currentSection, setCurrentSection }) => {
                       boxShadow: "0 10px 25px rgba(0, 0, 0, 0.2)",
                     }}
                   />
-                </motion.div>
+                </Motion.div>
               )}
 
               {/* Project Content */}
-              <motion.div
+              <Motion.div
                 initial={{ opacity: 0, x: 30 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: 0.4 + index * 0.1 }}
@@ -301,7 +301,7 @@ const Projects = ({ currentSection, setCurrentSection }) => {
                   order: project.image && isMobile ? 2 : 1, // Content second on mobile if image exists
                 }}
               >
-                <motion.h2
+                <Motion.h2
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.5 + index * 0.1 }}
@@ -313,9 +313,9 @@ const Projects = ({ currentSection, setCurrentSection }) => {
                   }}
                 >
                   {project.title}
-                </motion.h2>
+                </Motion.h2>
 
-                <motion.p
+                <Motion.p
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.6 + index * 0.1 }}
@@ -327,9 +327,9 @@ const Projects = ({ currentSection, setCurrentSection }) => {
                   }}
                 >
                   {project.description}
-                </motion.p>
+                </Motion.p>
 
-                <motion.div
+                <Motion.div
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.7 + index * 0.1 }}
@@ -360,9 +360,9 @@ const Projects = ({ currentSection, setCurrentSection }) => {
                       </li>
                     ))}
                   </ul>
-                </motion.div>
+                </Motion.div>
 
-                <motion.div
+                <Motion.div
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.8 + index * 0.1 }}
@@ -392,7 +392,7 @@ const Projects = ({ currentSection, setCurrentSection }) => {
                       </span>
                     ))}
                   </div>
-                </motion.div>
+                </Motion.div>
 
                 <div
                   style={{
@@ -402,7 +402,7 @@ const Projects = ({ currentSection, setCurrentSection }) => {
                   }}
                 >
                   {project.chromeStore && (
-                    <motion.a
+                    <Motion.a
                       href={project.chromeStore}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -431,11 +431,11 @@ const Projects = ({ currentSection, setCurrentSection }) => {
                         <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
                       </svg>
                       Chrome Store
-                    </motion.a>
+                    </Motion.a>
                   )}
 
                   {project.devpost && (
-                    <motion.a
+                    <Motion.a
                       href={project.devpost}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -464,11 +464,11 @@ const Projects = ({ currentSection, setCurrentSection }) => {
                         <path d="M6.002 1.61L0 12.004L6.002 22.39h11.996L24 12.004L17.998 1.61zm1.593 4.084h3.947c3.605 0 6.276 1.695 6.276 6.31c0 4.436-3.21 6.302-6.456 6.302H7.595zm2.517 2.449v7.714h1.241c2.646 0 3.862-1.55 3.862-3.861c.009-2.569-1.096-3.853-3.767-3.853Z" />
                       </svg>
                       Devpost
-                    </motion.a>
+                    </Motion.a>
                   )}
 
                   {project.researchPaper && (
-                    <motion.a
+                    <Motion.a
                       href={project.researchPaper}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -497,11 +497,11 @@ const Projects = ({ currentSection, setCurrentSection }) => {
                         <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z" />
                       </svg>
                       Research Paper
-                    </motion.a>
+                    </Motion.a>
                   )}
 
                   {project.github && (
-                    <motion.a
+                    <Motion.a
                       href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -530,14 +530,14 @@ const Projects = ({ currentSection, setCurrentSection }) => {
                         <path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z" />
                       </svg>
                       GitHub
-                    </motion.a>
+                    </Motion.a>
                   )}
                 </div>
-              </motion.div>
-            </motion.div>
+              </Motion.div>
+            </Motion.div>
           ))}
-        </motion.div>
-      </motion.div>
+        </Motion.div>
+      </Motion.div>
 
       <Footer
         currentSection={currentSection}

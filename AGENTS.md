@@ -1,18 +1,17 @@
-# Repository instructions
+﻿# Project Instructions
 
-## Project context
+## Portfolio
+- Read the Linear [identity brief](https://linear.app/kristian-diana/document/portfolio-revamp-interactive-identity-concepts-993965291ef4) and KRI-2 for context.
+- Vite mounts App and PortfolioJourney. Edit the live chapters there. The older standalone sections are reference material.
+- Keep About, Projects, Experience and Contact directly linkable in any order. Count each section once per visit to the site. Keep the J-perm optional.
+- Keep cube geometry in src/lib/rubiksCube.js. Preserve drag, keyboard rotation, reduced motion and the visible motion control.
+- Verify dates, metrics and public links with Kristian or approved sources. Avoid loading large demos until requested.
+- Use npm run dev locally. Check npm run lint, npm test, npm run build and npm run test:e2e. Inspect small screens and keyboard navigation after layout changes.
 
-- This is a React 19 single-page portfolio built with Vite, JavaScript/JSX, Tailwind CSS, and Framer Motion.
-- Keep changes consistent with the existing component and styling patterns.
-- Run `npm run lint` and `npm run build` to validate code changes.
+## Resume workflow
+- Use the master resume and approved source material as the source of truth.
+- Tailor the resume to the job description without inventing or exaggerating facts.
+- Have a reviewer check relevance, clarity, and factual support before producing the final PDF.
 
-## Project tracking
-
-- Linear MCP is available for organizing tasks and monitoring project work.
-- When a request is tied to a Linear issue or project, use Linear MCP to review the relevant context before making changes.
-- Keep Linear issue or project updates in sync when the user asks for tracking or monitoring; do not create or change Linear records without a clear request.
-
-## Web UI work
-
-- For layout or visual-design tasks, use relevant installed skills when available and follow their guidance alongside the existing project patterns.
-- Do not assume a particular design skill is installed; inspect available skills when needed.
+## Content sources
+- Consult ACCOMPLISHMENTS.md locally when available. Follow its corrections and distinguish confirmed results from drafts. Keep the bank private and out of version control and public assets.
